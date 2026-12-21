@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+<defs><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 1h.5m4 3h.7m-3 2h.6" stroke="#f6eadb" stroke-width=".6" opacity=".67"/></pattern></defs>
+<path fill="#cbc7ae" d="M0 0h960v560H0z"/>
+
+<circle cx="679" cy="143" r="94" fill="#e6b69f"/>
+<path fill="#8d9a86" d="M0 234q144-36 280-24l125-89 112 86 75-12 171 71 197-68v362H0z"/>
+<path fill="#6b8b86" d="M0 309q235-80 435-23t525-31v305H0Z"/>
+<path fill="#96a798" d="M0 343q229-56 440-16t520-20v253H0Z"/>
+<path fill="#afc3ae" d="M0 401q238-58 483-42t477-18v219H0Z"/>
+<path fill="#d2c3a2" d="M0 453q170-76 298-36 176 71 330 9 260-63 332 6v128H0Z"/>
+<path fill="#637969" d="M0 489q102-25 215-6 182 76 339 21 233-75 406-22v78H0Z"/>
+<path fill="#455c50" d="M0 535q153-61 324-6 94 23 215-9 287-64 421-7v47H0Z"/>
+<path d="M192 368h114m113 24h128m45-16h60m-389 21h104m374-46h70" stroke="#e2d5ad" fill="none" stroke-opacity=".82" stroke-width="3" stroke-linecap="round"/>
+<path d="M218 438h5m12 3h7m18 3h6m17-3h7m31 7h7m278-9h5m13-3h6m17-4h7m6 1h7m19-4h11" stroke="#e9a983" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+<path fill="url(#grain)" d="M0 0h960v560H0z"/><path d="M25 25h910v510H25z" fill="none" stroke="#fff0d6" stroke-width="1.4" stroke-opacity=".72"/>
+<g font-family="Georgia,serif" fill="#485f53" letter-spacing="4"><text x="50" y="89" font-size="22">LAKE SUWA</text><text x="50" y="115" font-size="12">FIELD SKETCH / ANIME NOTES</text></g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+  <defs>
+    <linearGradient id="wash" x2="0" y2="1"><stop stop-color="#bcc5a4"/><stop offset="1" stop-color="#828b68"/></linearGradient>
+    <pattern id="grain" width="8" height="7" patternUnits="userSpaceOnUse"><path d="M1 1h1m3 3h1m-4 2h.5" stroke="#f2e7c4" opacity=".38" stroke-width=".7"/></pattern>
+  </defs>
+  <path fill="#aab592" d="M0 0h960v560H0z"/><path fill="url(#wash)" d="M0 0h960v560H0z"/>
+  <circle fill="#e8cf99" cx="656" cy="168" r="112"/>
+  <path fill="#83926d" d="M0 256 156 180l106 54 140-78 108 80 126-40 130 60 194-58v224H0z"/>
+  <path fill="#6c805f" d="M0 323 176 246l142 59 170-53 147 71 197-86 128 42v155H0z"/>
+  <path fill="#708560" d="M0 381q208-75 422-19t265 60q110-62 273-24v162H0z"/>
+  <path fill="#c7b594" d="M268 560q185-87 352-138l173-39q-174 59-232 80t-107 97z"/>
+  <path fill="#475d48" d="M0 0h231l10 18q-95 80-177 132L43 560H0zm960 0H837l-12 21 50 47 41 73 12 419h32z"/>
+  <path fill="none" stroke="#526e54" stroke-width="10" stroke-linecap="round" d="M9 221q90-145 226-182m719 166Q859 87 738 61"/>
+  <g fill="#a5ad86"><ellipse cx="209" cy="38" rx="128" ry="26"/><ellipse cx="96" cy="90" rx="121" ry="23"/><ellipse cx="805" cy="47" rx="100" ry="24"/><ellipse cx="944" cy="119" rx="82" ry="22"/></g>
+  <g transform="translate(735 290)" fill="#a6a58d" stroke="#657061" stroke-width="2">
+    <path d="M17 109h54l10 12H9zm21-53h13v55H38zM26 26h37v30H26z"/>
+    <path fill="#66705e" d="M35 35h19v16H35z"/>
+    <path d="M7 26Q37 17 43 1h6q6 16 31 25z"/><path d="M39 2q-3-10 6-15 9 5 7 15z"/>
+  </g>
+  <ellipse cx="519" cy="481" rx="120" ry="11" fill="#59684d" opacity=".6"/>
+  <g fill="#a9664d" stroke="#593d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m449 382-13 50 4 42-7 3-6-44 6-55m108 7 22 46-8 44-9 1 7-44-22-31" fill="#90604c"/>
+    <path d="M418 358q-23-32-45-26l27 35 20 3z"/>
+    <path d="M410 365q18-29 77-34l67 8q24-18 34-59l10-46 17-8 28 7 20 21-7 13-35 7-13 65q-11 50-47 70l-21 23-2 43-10 2 2-50 8-28q-46 12-89-8l-10 42-2 43-10 1v-47l8-47q-19-7-25-25z"/>
+    <path d="M592 245q-20-23-12-48 26 5 29 31m17 3q2-31 27-36 1 25-15 41"/>
+    <path fill="#e1b28d" stroke="none" d="M612 267q6-2 14 6l-14 61q-9 33-25 54l-41 18q36-30 51-90z"/>
+  </g>
+  <g fill="#e9caa1"><circle cx="464" cy="354" r="3"/><circle cx="479" cy="364" r="3"/><circle cx="504" cy="350" r="3"/><circle cx="521" cy="358" r="3"/><circle cx="542" cy="359" r="3"/><circle cx="488" cy="347" r="3"/><circle cx="497" cy="367" r="3"/><circle cx="451" cy="368" r="3"/><circle cx="516" cy="373" r="3"/></g>
+  <circle cx="630" cy="246" r="3.5" fill="#372f2a"/><path d="m654 250 9 3-3 6-8-3z" fill="#372f2a"/>
+  <path fill="url(#grain)" d="M0 0h960v560H0z"/><path d="M28 28h904v504H28z" fill="none" stroke="#f3e7c8" stroke-opacity=".65"/>
+  <g fill="#283e32" font-family="Georgia, serif" letter-spacing="4"><text x="49" y="67" font-size="21">NARA</text><text x="50" y="91" font-size="11" letter-spacing="3">FIELD SKETCH / 12</text></g>
+</svg>

@@ -1,0 +1,102 @@
+body.opening-active { overflow: hidden; }
+
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 29px; }
+.hero-actions .button-ivory { margin-top: 0; }
+.button-opening {
+  color: #fff4e2; background: #202f27a8; border-color: #fff0d06b; padding-inline: 14px;
+}
+.button-opening:hover { color: #fff9ea; background: #283b30; border-color: #fff0d0; }
+.button-opening:focus-visible { outline-color: #fff5df; }
+
+.site-opening {
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; overflow: hidden; isolation: isolate;
+  background: #18231e; color: #fff5e2; color-scheme: dark;
+  --film-edge: clamp(18px, 4vw, 65px);
+}
+.site-opening::backdrop { background: #17211ca0; }
+.site-opening.is-leaving { animation: film-exit var(--film-exit) cubic-bezier(.45, 0, .8, 1) both; }
+.site-opening.is-leaving::backdrop { animation: film-exit var(--film-exit) ease both; }
+@keyframes film-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.opening-frames, .opening-frame, .opening-frame img, .opening-matte { position: absolute; inset: 0; width: 100%; height: 100%; }
+.opening-frames { z-index: -2; }
+.opening-frame { background: #40554d; opacity: 0; }
+.opening-frame img { object-fit: cover; }
+.frame-mountain { opacity: 1; z-index: 3; }
+.frame-mountain img { object-position: 59% 49%; }
+.frame-ocean { z-index: 1; background: #3d6063; }
+.frame-ocean img { object-position: 56% 56%; }
+.frame-city { z-index: 2; background: #3a3732; }
+.frame-city img { object-position: 50% 58%; }
+.opening-matte {
+  z-index: -1;
+  background: linear-gradient(0deg, #142019e6, #111e1744 34%, transparent 69%, #111e17aa), radial-gradient(ellipse at center, transparent 32%, #131e1899);
+}
+.opening-guide { position: absolute; inset: var(--film-edge); pointer-events: none; color: #fff3dd8c; }
+.opening-guide span { position: absolute; width: 17px; height: 17px; border: 0 solid; }
+.opening-guide span:nth-child(1) { inset: 0 auto auto 0; border-width: 1px 0 0 1px; }
+.opening-guide span:nth-child(2) { inset: 0 0 auto auto; border-width: 1px 1px 0 0; }
+.opening-guide span:nth-child(3) { inset: auto 0 0 auto; border-width: 0 1px 1px 0; }
+.opening-guide span:nth-child(4) { inset: auto auto 0 0; border-width: 0 0 1px 1px; }
+.opening-top, .opening-bottom {
+  position: absolute; inset-inline: calc(var(--film-edge) + 15px); display: flex; gap: 13px;
+  align-items: center; justify-content: space-between;
+}
+.opening-top { top: calc(var(--film-edge) + 13px); }
+.opening-bottom { bottom: calc(var(--film-edge) + 13px); }
+.opening-index, .opening-bottom {
+  color: #ffebd2; font: 650 10px/1.35 system-ui, sans-serif; letter-spacing: .19em;
+}
+.opening-index span { display: inline-block; width: 6px; height: 6px; background: #f1b391; border-radius: 50%; margin-right: 4px; }
+.opening-index b, .opening-bottom b { color: #f1b391; }
+.opening-bottom hr { flex: 1; margin: 0; border: 0; border-block-start: 1px solid #fff5e247; }
+.opening-skip {
+  display: flex; align-items: center; gap: 7px; min-height: 43px; padding: 6px 11px;
+  background: #17251edb; border: 1px solid #fff4d88a; border-radius: 6px;
+  color: #fff5e2; font-size: 13px; white-space: nowrap;
+}
+.opening-skip:hover { border-color: #fff5df; background: #293e32; }
+.opening-skip:focus-visible { outline-color: #ffddab; }
+.opening-shot {
+  position: absolute; inset-inline: max(calc(var(--film-edge) + 18px), 8vw);
+  bottom: clamp(104px, 20vh, 220px); display: grid; gap: 10px;
+  opacity: 0; text-shadow: 0 2px 28px #111b17;
+}
+.opening-shot small, .opening-edition { color: #ffdfae; font: 650 clamp(10px, 1.08vw, 14px)/1.5 system-ui, sans-serif; letter-spacing: .25em; }
+.opening-shot > span { font: 700 clamp(34px, 6vw, 82px)/1.17 var(--serif); letter-spacing: .065em; }
+.opening-title {
+  position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: clamp(10px, 2vh, 19px);
+  padding: 80px 34px; text-align: center; pointer-events: none; text-shadow: 0 3px 32px #13201b;
+  background: radial-gradient(ellipse at center, #14201baf, #17271e20 71%);
+}
+.opening-seal .brand-mark { width: clamp(52px, 7vw, 84px); color: #b8533d; filter: drop-shadow(0 4px 20px #19251fb0); }
+.opening-title h2 { font: 700 clamp(42px, 8.3vw, 115px)/1.14 var(--serif); letter-spacing: .11em; }
+.opening-title p { font-size: clamp(13px, 1.7vw, 20px); line-height: 1.6; color: #fff0d7; }
+.site-opening.is-playing .frame-mountain { animation: film-mountain var(--film-length) linear both; }
+.site-opening.is-playing .frame-ocean { animation: film-ocean var(--film-length) linear both; }
+.site-opening.is-playing .frame-city { animation: film-city var(--film-length) linear both; }
+.site-opening.is-playing .opening-frame img { animation: film-pan var(--film-length) ease-out both; }
+.site-opening.is-playing .frame-ocean img { animation-direction: reverse; }
+.site-opening.is-playing .frame-mountain .opening-shot { animation: film-shot var(--film-length) ease both; }
+.site-opening.is-playing .frame-ocean .opening-shot { animation: film-shot-ocean var(--film-length) ease both; }
+.site-opening.is-playing .frame-city .opening-shot { animation: film-shot-city var(--film-length) ease both; }
+.site-opening.is-playing .opening-title { animation: film-title var(--film-length) var(--ease) both; }
+@keyframes film-mountain { 0%, 21% { opacity: 1; } 28%, 69% { opacity: 0; } 79%, 100% { opacity: 1; } }
+@keyframes film-ocean { 0%, 18% { opacity: 0; } 24%, 52% { opacity: 1; } 56%, 100% { opacity: 0; } }
+@keyframes film-city { 0%, 45% { opacity: 0; } 53%, 78% { opacity: 1; } 84%, 100% { opacity: 0; } }
+@keyframes film-pan { from { scale: 1.03; } to { scale: 1.13; } }
+@keyframes film-shot { 0% { opacity: 0; translate: 0 12px; } 10%, 19% { opacity: 1; translate: 0; } 25%, 100% { opacity: 0; } }
+@keyframes film-shot-ocean { 0%, 23% { opacity: 0; translate: 0 12px; } 33%, 44% { opacity: 1; translate: 0; } 51%, 100% { opacity: 0; } }
+@keyframes film-shot-city { 0%, 49% { opacity: 0; translate: 0 12px; } 58%, 66% { opacity: 1; translate: 0; } 73%, 100% { opacity: 0; } }
+@keyframes film-title { 0%, 69% { opacity: 0; translate: 0 13px; } 82%, 100% { opacity: 1; translate: 0; } }
+
+@media (max-width: 550px) {
+  .hero-actions { margin-top: 23px; }
+  .opening-index, .opening-bottom { font-size: 8px; letter-spacing: .11em; }
+  .opening-bottom { gap: 7px; }
+  .opening-guide span { width: 11px; height: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-opening.is-leaving::backdrop { animation: none; }
+}

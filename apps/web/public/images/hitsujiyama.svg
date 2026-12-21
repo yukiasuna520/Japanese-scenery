@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+<defs><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 1h.5m4 3h.7m-3 2h.6" stroke="#f6eadb" stroke-width=".6" opacity=".67"/></pattern></defs>
+<path fill="#f2dfbf" d="M0 0h960v560H0z"/>
+
+<circle cx="730" cy="146" r="85" fill="#e4af91"/><path fill="#7f8d78" d="M0 288q130-95 254-49l167-124 61 27 67 60 74-16 91 67 246-25v332H0Z"/>
+<path fill="#b1a895" d="m327 185 94-70 61 27 61 54-103-28-38 9-30 31Z"/>
+<path fill="#8e9b78" d="M0 313q211-63 419-10t541-45v302H0z"/>
+<path fill="#a9849b" d="M0 363q278-92 458-28 210 61 502-29v254H0z"/>
+<path fill="#d7a0aa" d="M0 449q153 13 379-60 336-114 581-23v60q-225-62-569 35T0 506Z"/>
+<path fill="#ecd2c5" d="M0 489q211 13 452-74t508-25v32q-220-62-507 45T0 539Z"/>
+<path fill="#c48b9d" d="M0 560q173-21 397-66 187-55 301-52t262 40v78Z"/>
+<path fill="#eee3bc" d="M155 560q226-133 434-175 153-33 255-5-109-6-253 33-201 55-341 147Z"/>
+<path fill="none" stroke="#f0c5bc" stroke-width="4" stroke-linecap="round" d="m51 401 40-13m74 12 64-22m567 63 68 5m-101 54 79-4m-704 33 46-7"/>
+
+<path fill="url(#grain)" d="M0 0h960v560H0z"/><path d="M25 25h910v510H25z" fill="none" stroke="#fff0d6" stroke-width="1.4" stroke-opacity=".72"/>
+<g font-family="Georgia,serif" fill="#5c5449" letter-spacing="4"><text x="50" y="89" font-size="22">HITSUJIYAMA</text><text x="50" y="115" font-size="12">FIELD SKETCH / ANIME NOTES</text></g>
+</svg>

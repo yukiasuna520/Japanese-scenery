@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#848f91"/><stop offset="1" stop-color="#cec5aa"/></linearGradient>
+    <pattern id="paper" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M1 1h.5m3 2h.5m-3 2h.5" stroke="#f8ecc8" stroke-opacity=".55" stroke-width=".7"/></pattern>
+    <pattern id="windows" width="37" height="27" patternUnits="userSpaceOnUse"><path d="M2 2h30v20H2z" fill="#607575"/><path d="M2 2h15v20H2z" fill="#d8cfb6" opacity=".35"/></pattern>
+  </defs>
+  <path fill="#afb5ad" d="M0 0h960v560H0z"/>
+  <path fill="url(#sky)" d="M0 0h960v560H0z"/>
+  <circle cx="681" cy="191" r="127" fill="#d6aa80"/>
+  <circle cx="681" cy="191" r="122" fill="none" stroke="#e3c599" stroke-opacity=".55"/>
+  <path fill="#7f8f89" d="M0 278h82v-38h101v60h134v-18h82v79H0zm678 19h77v-41h101v20h104v121H678z"/>
+  <path fill="#778380" d="m0 338 365 44v126L0 530zm960 3-329 54v107l329 18z"/>
+  <path fill="url(#windows)" d="m0 354 365 41v96L0 512zm960 3-329 48v80l329 17z"/>
+  <path d="M0 522h960v38H0z" fill="#5e6b64"/>
+  <g stroke="#33484d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m563 321 35-207 22-7 21 19-24 244-20 35z" fill="#b9c4ba"/>
+    <path d="m608 143 14 6-19 154-14-2z" fill="#60747c" stroke="none"/>
+    <path d="m393 301 164-2 36 70-36 106H405l-42-96z" fill="#516a72"/>
+    <path d="m462 320-40 31-72-23-8-46 32-52 65 12m49 78 43 27 73-27 4-49-37-43-61 13" fill="#e1dfca"/>
+    <path d="m380 259 47 10 0 29-38 3-28-15zM580 257l-49 10 2 29 38 3 28-15z" fill="#92a099"/>
+    <path d="m362 325-12 36-13 77 38 21 38-72-9-47m174-14 14 34 22 77-39 21-42-70 7-47" fill="#adbdb7"/>
+    <path d="m352 397 48 15-25 44-38-19zm244 1-46 15 25 43 39-19z" fill="#d8dece"/>
+    <path d="m399 435 48-20 32 24 34-25 51 20-7 54-36 71h-52l-6-61-6 61h-58l-22-80z" fill="#e5e0c9"/>
+    <path d="m404 465 64-26 21 1 65 25-17 28-42-17-27-2-55 20z" fill="#8c5548"/>
+    <path d="m433 264 39 14 43-17 28 63-31 79-67-1-32-76z" fill="#436072"/>
+    <path d="m429 305 43 13 53-13-11 38-36 17-40-18z" fill="#a99b67"/>
+    <path d="m467 350 26-1 7 28-21 31-23-30z" fill="#97594b"/>
+    <path d="m434 194 19-23 45-1 22 23 5 41-19 31h-55l-23-26z" fill="#e8e5d0"/>
+    <path d="m428 223 28-15h41l30 15-23 22-15-3-11 15-14-15-14 3z" fill="#557079"/>
+    <path d="m440 185 36 16 34-17-16 24h-37z" fill="#a99b67"/>
+    <path d="m447 232 18 1m29 0 16-2" fill="none" stroke="#e6d69c" stroke-width="4"/>
+    <path d="m467 254 11-11 12 11-6 12h-11z" fill="#a15446"/>
+  </g>
+  <path fill="url(#paper)" d="M0 0h960v560H0z"/>
+  <path d="M28 28h904v504H28z" fill="none" stroke="#f3e7c8" stroke-opacity=".6" stroke-width="1"/>
+  <g fill="#263c3d" font-family="Georgia, serif" letter-spacing="4"><text x="49" y="66" font-size="21">FUKUOKA</text><text x="50" y="89" font-size="11" letter-spacing="3">FIELD SKETCH / 07</text></g>
+</svg>

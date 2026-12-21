@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 28">
+  <defs><linearGradient id="petal" x2="0" y2="1"><stop stop-color="#ffedf5"/><stop offset=".52" stop-color="#f5b3ca"/><stop offset="1" stop-color="#dd719a"/></linearGradient></defs>
+  <path d="M12 25.4C7.1 22 1.9 16.3 2 10.2 2.1 4.3 5.5 2 9.1 1.8l2.9 4 2.9-4c3.6.2 7 2.5 7.1 8.4.1 6.1-5.1 11.8-10 15.2Z" fill="url(#petal)" stroke="#d2789c" stroke-width=".9" stroke-linejoin="round"/>
+  <path d="M12 22.6c.4-4 1.1-7 2.3-9.5" fill="none" stroke="#fff3f9" stroke-opacity=".88" stroke-linecap="round"/>
+</svg>

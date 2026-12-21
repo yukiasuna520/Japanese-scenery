@@ -1,0 +1,96 @@
+/* Rapid taps on the illustrated UI should show petals, not the browser's selection menu. */
+#root { -webkit-user-select: none; user-select: none; }
+#root :is(input, textarea, [contenteditable]:not([contenteditable="false"])) {
+  -webkit-user-select: text; user-select: text;
+}
+#root :is(.place-dialog, .site-opening, .language-control, .card-romaji) {
+  -webkit-user-select: none; user-select: none;
+}
+
+.click-sakura {
+  position: fixed; inset: auto; z-index: 50; display: block; width: 0; height: 0;
+  margin: 0; padding: 0; border: 0; overflow: visible; pointer-events: none; background: transparent;
+  animation: click-sakura-fade .84s ease-out both;
+}
+.click-sakura-local { position: absolute; }
+.sakura-flower, .sakura-petal {
+  position: absolute; left: 0; top: 0; pointer-events: none;
+  background: center / contain no-repeat;
+}
+.sakura-flower {
+  width: var(--size); height: var(--size);
+  background-image: url('/images/sakura-bloom.svg');
+  filter: drop-shadow(0 1px 2px #76274230);
+  animation: sakura-bloom .50s cubic-bezier(.19, .68, .28, 1) var(--delay) both;
+}
+.sakura-petal {
+  width: var(--size); height: calc(var(--size) * 1.25);
+  background-image: url('/images/sakura-petal.svg');
+  filter: drop-shadow(0 1px 1px #76274230);
+  animation: sakura-drift var(--petal-duration) var(--delay) both;
+}
+.sakura-petal:nth-child(odd) { filter: drop-shadow(0 1px 1px #76274230) saturate(.72) brightness(1.13); }
+[data-sakura-style="orbit"] .sakura-petal { animation-name: sakura-orbit; }
+[data-sakura-style="shower"] .sakura-petal { filter: drop-shadow(0 1px 2px #88345330) saturate(.55) brightness(1.15); }
+@keyframes sakura-orbit {
+  0% { transform: translate(-50%, -50%) rotate(-30deg) scale(.15); opacity: 0; }
+  37% { transform: translate(calc(-50% + var(--drift-x)), calc(-50% + var(--drift-y))) rotate(calc(var(--turn) * .33)); opacity: 1; }
+  100% { transform: translate(calc(-50% + var(--end-x)), calc(-50% + var(--end-y))) rotate(var(--turn)) scale(.56); opacity: 0; }
+}
+@keyframes sakura-bloom {
+  0% { transform: translate(-50%, -50%) rotate(-45deg) scale(.24); opacity: 0; }
+  39% { transform: translate(calc(-50% + var(--flower-x)), calc(-50% + var(--flower-y))) rotate(-13deg) scale(1); opacity: 1; }
+  100% { transform: translate(calc(-50% + var(--flower-x)), calc(-50% + var(--flower-y))) rotate(9deg) scale(1.15); opacity: 0; }
+}
+@keyframes sakura-drift {
+  0% { transform: translate(-50%, -50%) rotate(0deg) scale(.24); opacity: 0; animation-timing-function: cubic-bezier(.18, .69, .34, 1); }
+  52% { transform: translate(calc(-50% + var(--drift-x)), calc(-50% + var(--drift-y))) rotate(calc(var(--turn) * .68)) scale(1) scaleX(var(--flutter)); opacity: .94; animation-timing-function: ease-in-out; }
+  100% { transform: translate(calc(-50% + var(--end-x)), calc(-50% + var(--end-y))) rotate(var(--turn)) scale(.73); opacity: .04; }
+}
+@keyframes click-sakura-fade {
+  0%, 43% { opacity: .53; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .click-sakura { display: none; }
+}
+.rain-ripple { animation: rain-fade .63s ease-out both; }
+.rain-ripple::before, .rain-ripple::after {
+  content: ""; position: absolute; left: -27px; top: -21px; width: 54px; height: 42px;
+  border-radius: 50%; border: 1px solid #5e929d; box-shadow: inset 0 0 0 1px #effcf64a;
+  animation: rain-spread .56s cubic-bezier(.18, .64, .27, 1) both;
+}
+.rain-ripple::after { animation-delay: .07s; }
+:root[data-theme="dark"] .rain-ripple::before, :root[data-theme="dark"] .rain-ripple::after { border-color: #b1d8d6; }
+@keyframes rain-spread {
+  from { transform: scale(.13); opacity: .73; }
+  36% { opacity: .51; }
+  to { transform: scale(1); opacity: 0; }
+}
+@keyframes rain-fade { from { opacity: .85; } to { opacity: 0; } }
+
+.pointer-trail { animation: quiet-trail .44s ease-out both; }
+.pointer-trail::before {
+  content: ""; position: absolute; left: -4px; top: -5px; width: 8px; height: 10px;
+}
+.sakura-trail::before { background: url('/images/sakura-petal.svg') center / contain no-repeat; transform: rotate(-24deg); }
+.rain-trail::before {
+  top: -2px; height: 4px; border-radius: 50%;
+  background: #6595a1; box-shadow: 0 0 3px #a2ccd0;
+}
+:root[data-theme="dark"] .rain-trail::before { background: #b7dfdc; }
+@keyframes quiet-trail {
+  0% { transform: scale(.65); opacity: .36; }
+  25% { opacity: .38; }
+  100% { transform: translate(var(--trail-x), var(--trail-y)) scale(1.12); opacity: 0; }
+}
+.snow-puff { animation: snow-puff-fade .61s ease-out both; }
+.snow-puff::before, .snow-puff::after, .snow-trail::before {
+  content: ""; position: absolute; left: -3px; top: -3px; width: 6px; height: 6px;
+  border-radius: 50%; background: #e5f6fa; box-shadow: 0 0 2px #517a92;
+}
+.snow-puff::before { box-shadow: -5px 4px 1px #d7edf5, 5px -5px 1px #d7edf5; animation: snow-drift .61s ease-out both; }
+.snow-puff::after { width: 3px; height: 3px; animation: snow-drift .53s ease-out reverse both; }
+@keyframes snow-drift { to { transform: translate(8px, 12px) scale(1.7); } }
+@keyframes snow-puff-fade { from { opacity: .63; } to { opacity: 0; } }
+.snow-trail::before { width: 3px; height: 3px; }

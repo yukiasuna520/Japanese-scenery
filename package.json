@@ -1,0 +1,17 @@
+{
+  "name": "moniter",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "node": ">=22.12.0" },
+  "workspaces": ["apps/web", "apps/api"],
+  "scripts": {
+    "dev": "concurrently --kill-others --names WEB,API \"npm run dev:web\" \"npm run dev:api\"",
+    "dev:web": "npm run dev --workspace @moniter/web",
+    "dev:api": "npm run dev --workspace @moniter/api",
+    "build": "npm run build --workspace @moniter/web",
+    "start": "npm run start --workspace @moniter/api",
+    "test": "npm run test --workspaces",
+    "scenery": "node apps/api/scripts/scenery.mjs"
+  },
+  "devDependencies": { "concurrently": "^10.1.0" }
+}

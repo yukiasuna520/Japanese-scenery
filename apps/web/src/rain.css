@@ -1,0 +1,70 @@
+.rain-layer {
+  position: fixed; inset: 0; width: 100%; height: 100%; z-index: 6;
+  pointer-events: none; visibility: visible;
+}
+.weather-toggle {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px; flex: none; min-width: 39px; height: 39px; padding: 0 8px;
+  border: 1px solid var(--rule); border-radius: 8px; background: var(--field); color: var(--pine);
+}
+.weather-toggle:hover { border-color: var(--outline); background: var(--hover); }
+.weather-toggle:is([data-mode="rain"], [data-mode="snow"], [data-mode="sakura"]) { color: var(--on-pine); background: var(--pine); border-color: var(--pine); }
+.weather-caption { font-size: 11px; white-space: nowrap; }
+.weather-credit { margin-top: 12px; color: var(--footer-muted); font-size: 11px; }
+.weather-credit a { text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 960px) {
+  .weather-caption { display: none; }
+}
+@media (max-width: 550px) {
+  .weather-toggle { width: 32px; min-width: 32px; height: 32px; padding: 0; }
+}
+@media (max-width: 345px) {
+  .weather-toggle { width: 28px; min-width: 28px; height: 30px; }
+}
+@media (forced-colors: active) {
+  .rain-layer { visibility: hidden; }
+  .weather-toggle:is([data-mode="rain"], [data-mode="snow"], [data-mode="sakura"]) { border: 2px solid Highlight; }
+}
+
+.weather-control { position: relative; }
+.weather-toggle { list-style: none; }
+.weather-toggle::-webkit-details-marker { display: none; }
+.weather-toggle[data-mode="off"] { opacity: .66; }
+.weather-control[open] .weather-toggle { border-color: var(--outline); }
+.weather-panel {
+  position: absolute; z-index: 11; right: 0; top: calc(100% + 9px); width: min(245px, calc(100vw - 24px));
+  padding: 13px; border: 1px solid var(--rule); border-radius: 9px; background: var(--white);
+  box-shadow: 0 12px 34px var(--shadow); color: var(--ink);
+}
+.weather-panel h2 { font-size: 15px; line-height: 1.4; }
+.weather-reading, .weather-notice { margin-top: 6px; color: var(--fog); font-size: 12px; line-height: 1.55; }
+.weather-notice { color: var(--rust); }
+.weather-panel fieldset { display: grid; border: 0; padding: 0; margin: 9px 0 0; }
+.weather-panel label {
+  display: flex; align-items: center; gap: 9px; min-height: 35px; padding-inline: 7px;
+  border-radius: 5px; font-size: 13px; line-height: 1.5; color: var(--pine); cursor: pointer;
+}
+.weather-panel label:hover, .weather-panel label:has(input:checked) { background: var(--hover); }
+.weather-panel input[type="radio"] { margin: 0; flex: none; accent-color: var(--pine); cursor: pointer; }
+@media (max-width: 690px) {
+  .weather-panel { position: fixed; inset: auto 12px auto auto; top: 99px; }
+}
+
+
+.dialog-photo .rain-layer { position: absolute; z-index: 1; }
+.dialog-photo .illustration-tag { z-index: 2; }
+.dialog-meta:has(.weather-control[open]) { position: relative; z-index: 3; }
+.dialog-controls .weather-toggle { min-width: 35px; width: 35px; height: 35px; padding: 0; }
+.dialog-controls .weather-caption { display: none; }
+.dialog-controls .weather-panel { position: absolute; top: calc(100% + 8px); right: 0; width: min(230px, calc(100vw - 54px)); }
+.dialog-controls { flex-wrap: wrap; }
+
+
+/* Keep the settings panel in the dialog's scrollable content rather than clipping its last option. */
+.dialog-controls:has(.weather-control[open]) {
+  display: grid; grid-template-columns: auto auto auto; align-items: center;
+}
+.dialog-controls .weather-control[open] { display: contents; }
+.dialog-controls .weather-control[open] > summary { grid-column: 3; grid-row: 1; justify-self: end; }
+.dialog-controls .weather-panel {
+  position: static; grid-column: 1 / -1; width: 100%; margin: 0;
+}

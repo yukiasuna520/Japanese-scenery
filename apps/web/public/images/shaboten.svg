@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#ebd9ae"/><stop offset="1" stop-color="#d4b989"/></linearGradient>
+    <pattern id="grain" width="8" height="8" patternUnits="userSpaceOnUse"><path stroke="#f9edc8" stroke-width=".7" opacity=".6" d="M1 1h1m3 3h.7m-4 2h.5"/></pattern>
+  </defs>
+  <path fill="#e9d6ad" d="M0 0h960v560H0z"/><path fill="url(#paper)" d="M0 0h960v560H0z"/>
+  <circle cx="681" cy="156" r="99" fill="#e0a57b"/>
+  <circle cx="681" cy="156" r="94" fill="none" stroke="#efc592" stroke-width="1.4"/>
+  <path fill="#859474" d="M0 303Q171 294 269 169q42-54 100-10 138 113 310 158l281 25v218H0Z"/>
+  <path fill="#6f896e" d="M0 337q162-45 313-27t330 29q131-23 317-7v228H0Z"/>
+  <path fill="#c6a47e" d="M0 405q155-55 304-15t322 12q153-51 334-37v195H0Z"/>
+  <path fill="#a9b49d" d="M42 560q127-108 304-102 107 15 160 0 143-41 274 102Z"/>
+  <path d="M193 515h197m-155 17h223m51-12h75" stroke="#dde0c4" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M606 494q139 12 171-6" stroke="#897d5d" stroke-width="6" opacity=".65" stroke-linecap="round"/>
+  <ellipse cx="477" cy="453" rx="193" ry="23" fill="#5c583f" opacity=".29"/>
+  <g stroke="#494439" stroke-width="4" stroke-linejoin="round">
+    <path fill="#92664b" d="M371 419q-1 24-8 35h-21l-7-36m190 3q1 22-2 32h-24l-9-38"/>
+    <path fill="#b08260" d="M322 427q-24-10-30-35-11-42 23-74 41-38 99-41 82-4 126 41l6 12q14-10 23-27l12-24 38-14 31 6 15 23 42 14 10 23-15 20-50 9-37-3q-17 41-51 65l-9 33h-26l-3-24q-72 16-131-1l-9 26h-28l-4-24Z"/>
+    <path fill="#ae7c5a" d="M591 277q-1-25 12-31 15-5 20 22m24 7q6-20 19-17 15 9 3 29"/>
+    <path d="M685 338q15 1 27-10" fill="none" stroke-linecap="round"/>
+  </g>
+  <path d="M314 396q10 26 45 29m46 3q53 12 103-1m32-13q31-19 47-51" fill="none" stroke="#936347" stroke-width="3" stroke-linecap="round"/>
+  <path d="M625 303q11-8 23 2" fill="none" stroke="#38372d" stroke-width="4" stroke-linecap="round"/>
+  <path d="M702 309q17 4 13 14-8 8-21 0Z" fill="#5a4a38"/>
+  <g fill="#506f52" stroke="#435f48" stroke-width="2">
+    <path d="M784 475v-79q-22-4-28-24l-3-28q0-9 9-9 8 0 9 11l3 21q3 9 10 11v-73q0-12 11-12 10 0 10 12v48q11-4 13-14l5-23q2-10 10-8 9 2 7 12l-5 23q-4 25-30 30v102Z"/>
+    <path d="M178 458v-34q-22-8-19-26 2-9 11-8 7 2 7 11 0 4 3 6 3-25 15-25 11 0 10 13l-6 66Z"/>
+  </g>
+  <path d="M27 27h906v506H27z" fill="none" stroke="#faf1d4" stroke-opacity=".8" stroke-width="1.5"/>
+  <path fill="url(#grain)" d="M0 0h960v560H0z"/>
+  <g fill="#3b5241" font-family="Georgia,serif" letter-spacing="4"><text x="49" y="68" font-size="22">IZU SHABOTEN</text><text x="51" y="94" font-size="12">FIELD SKETCH / NEARBY</text></g>
+</svg>

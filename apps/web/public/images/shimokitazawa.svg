@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560">
+<defs><pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 1h.5m4 3h.7m-3 2h.6" stroke="#f6eadb" stroke-width=".6" opacity=".67"/></pattern></defs>
+<path fill="#617677" d="M0 0h960v560H0z"/>
+
+<circle cx="691" cy="169" r="86" fill="#d9ac88"/><path fill="#384d4c" d="M0 201h193v-36h182v84l132 56 98-34v-66h159v-36h196v391H0Z"/>
+<path fill="#ac8c74" d="m0 212 293 52v296H0z"/><path fill="#816c62" d="m960 230-326 59v271h326z"/>
+<path fill="#5c736c" d="m315 303 179 61 121-28v224H274Z"/>
+<path fill="#b5a58c" d="m0 560 448-137 139-1 373 138Z"/>
+<path fill="#946e59" d="m590 481 242 79h-67l-197-77z"/>
+<path fill="#c0a486" d="M66 371h144v189H66z"/><path fill="#2d4748" d="M104 430h69v130h-69z"/>
+<path fill="#e7c095" d="M47 269h205v60H47z"/><path fill="#c1725f" d="M47 318h205v11H47z"/>
+<text x="67" y="306" fill="#273d3b" font-size="25" font-family="Georgia,serif" letter-spacing="4">LIVE HOUSE</text>
+<path d="M727 353h58v76h-58zm79-12h63v80h-63zm85-12h55v83h-55zM48 354h184" fill="none" stroke="#e2bd97" stroke-width="5"/>
+<path fill="#9a7564" d="M345 353h48v79h-48z"/><path stroke="#cab097" stroke-width="6" d="M450 405h23m49-6h29m38-9h17"/>
+
+<path fill="url(#grain)" d="M0 0h960v560H0z"/><path d="M25 25h910v510H25z" fill="none" stroke="#fff0d6" stroke-width="1.4" stroke-opacity=".72"/>
+<g font-family="Georgia,serif" fill="#faedda" letter-spacing="4"><text x="50" y="89" font-size="22">SHIMOKITAZAWA</text><text x="50" y="115" font-size="12">FIELD SKETCH / ANIME NOTES</text></g>
+</svg>
