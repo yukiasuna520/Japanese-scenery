@@ -7,8 +7,8 @@ import { openSceneryDb } from './scenery-db.js';
 const envFile = fileURLToPath(new URL('../../../.env', import.meta.url));
 if (existsSync(envFile)) loadEnvFile(envFile);
 
-const host = '127.0.0.1';
-const port = Number(process.env.API_PORT ?? 3001);
+const host = process.env.HOST ?? '0.0.0.0';
+const port = Number(process.env.PORT ?? process.env.API_PORT ?? 3001);
 if (!Number.isInteger(port) || port < 1 || port > 65535) {
   throw new Error('API_PORT 必须是 1 到 65535 之间的整数。');
 }
