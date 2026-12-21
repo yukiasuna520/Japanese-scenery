@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: japanese-scenery
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.17.0
+      - key: DASHSCOPE_API_KEY
+        sync: false
+      - key: DASHSCOPE_SCENERY_MODEL
+        value: qwen-plus
