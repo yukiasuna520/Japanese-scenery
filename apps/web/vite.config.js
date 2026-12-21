@@ -20,7 +20,7 @@ export default defineConfig(({ mode }) => {
   return {
     plugins: [react()],
     server: {
-      host: '127.0.0.1',
+      host: env.HOST || '127.0.0.1',
       port: webPort,
       strictPort: true,
       proxy: { '/api': `http://127.0.0.1:${apiPort}` },
