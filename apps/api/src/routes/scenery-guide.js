@@ -111,7 +111,10 @@ async function askModel({ request, token, model, lang, question, facts, anime })
       ],
     }),
   });
-  if (!response.ok) throw new Error('Guide model unavailable');
+  if (!response.ok) {
+    const detail = await response.text().catch(() => '');
+    throw new Error(`Guide model unavailable: HTTP ${response.status} ${detail.slice(0, 300)}`);
+  }
   const data = await response.json();
   const choice = data.choices?.[0];
   if (choice?.finish_reason !== 'stop' || typeof choice.message?.content !== 'string') {
@@ -132,6 +135,7 @@ export function createSceneryGuideRouter(catalog, {
   proxyUrl = process.env.DASHSCOPE_PROXY_URL,
 } = {}) {
   const router = Router();
+  if (token) console.log(`[guide] DashScope key loaded (len=${token.length}, prefix=${token.slice(0, 6)})`);
   const upstreamRequest = token && proxyUrl?.trim()
     ? (() => {
         const dispatcher = new ProxyAgent(proxyUrl.trim());
